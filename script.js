@@ -67,78 +67,78 @@ const redacoes = [
   },
 
   {
-    titulo: "Desafios ambientais",
-    categoria: "Meio ambiente",
-    descricao: "Preservação e responsabilidade ambiental.",
-    texto: "Adicione aqui o texto completo desta redação."
+    titulo: "Padrões de beleza",
+    categoria: "TEMA 2",
+    descricao: "A estética como imperativo: riscos e implicações do uso indiscriminado de canetas emagrecedoras.",
+    texto: "A música weight watchers recem lançada pela cantora norte-americana Melanie Martinez, fala sobre como as pessoas observam o corpo dela e como ela procurou diversas formas de emagrecer, sendo por corurgues e até mesmo remédio. Nesse contexto, observa se, no Brasi, a crescente utilização de canetas emagrecedoras como solução rápida para o emagrecimento, muitas vezes sem arientação médica. Tal cenário revela não apenas a influência de padrões estéticos irrenis, mas também os riscos à saúde decorrentes do uso indiscriminado desses medicamentos. Em primeiro lugar, destaca se o papel da mídia e das redes sociais na propagação de um ideal de corpo perfeito. Plataformas digitais frequentemente promovem essa magneza extrema como a ideal perfeito, incentivando práticas imediatéstas para alcançar esses padrões. Dessa forma, muitos indivíduos, pressionados socialmente, recormem a mélodos rápidos, curio a canela, sem considerar seus efeitos colaterais. Essa busca por resultados instantâneos evidência a fragilidade da educação em saúde da população e a falta de pensamento critico diante das informações divulgadas. Além disso, é importante ressaltar os riscos fisicas e psicológicos relacionados ao uso indevido dessas substâncias. Medicarnentos como esses, quando utilizados sem acompanhamento profissional, podem causar efeitos adversos graves, como alterações hormonais e problemas metabolicos. Assim, o uso indecente dessa canela não apenas compromete a saúde física, como também agrava questões emocionais, como transtomos alimentares e ansiedade. Com tudo, o ministério da saúde, em conjunto com as midias sociais devem promover campanhas educativas que alertem sobre os riscos du uso inadequado de medicamentos para emagrecimento, com conteúdos acessiveis e informativas.Adicione aqui o texto completo desta redação."
   },
 
   {
-    titulo: "Cultura e memória",
-    categoria: "Sociedade",
-    descricao: "A importância de preservar histórias.",
-    texto: "Adicione aqui o texto completo desta redação."
+    titulo: "Inteligência artificial",
+    categoria: "TEMA 3",
+    descricao: "O uso da Inteligência Artificial e as deepfakes: o que é real e o que é fictício na vida online?",
+    texto:"A música spider web da cantora Melanie Martinez questiona una sociedade distópica, onde as pessoas estão allenadas pelo uso de inteligência artificial e não conseguem separar o que é real e irreal. Na atualidade, o uso regular da IA term como principal fonte de "deepfakes" (audios, videos e fotos geradas por (A), é utilizada normalmente para videos em redes sociais, mas pode ser uma ferramenta para aplicação de "golpes" ou até mesmo falsificação de documentos. O usu também esta contribuindo com a emburrecimento da sociedade, principalmente no público juvenil, onde qual quer dúvida procura usar a inteligência artificial sern questionamentos ou outros pontos de vista. Noticias do G1 sobre golpes usando deepfake estão cada vez mais presente no cotidiano, com isso a população fica mais vulnerável a esse tipo de crime, já que muitas vezes não consegue diferenciar o que é real do que é falso. Isso mostra como o uso da inteligência artificial pode trazer riscos quando não ha informação e cuidado ao utilizá-la. Nesse mesmo cenário, o uso frequente dessa ferramenta afeta a forma como nos pensamos, principalmente na geração jovem, que ao utilizar a IA não questiona as respostas e confia cegamente. A leoria do filósofo Zygmunt Bauman, mostra que a sociedade atual vive de forma rápida e superficial, onde as pessoas não param de refletir profundamente sobre as informações que recebem. Isso se relaciona diretamente com o uso da inteligência artificial, ja que muitus passam a depender dela para atiter respostas prontas, sem questionar ou buscar outros pontos de vista. Dessa forma, é essencial incentivar um uso mais consciente dessa tecnologia, valorizando o pensamento crítico e a reflexão."
   },
 
   {
-    titulo: "Juventude e tecnologia",
-    categoria: "Tecnologia",
-    descricao: "Os impactos da tecnologia na juventude.",
-    texto: "Adicione aqui o texto completo desta redação."
+    titulo: "Casas de apostas",
+    categoria: "TEMA 4",
+    descricao: "Da diversão ao endividamento: efeitos socioeconômicos das bets na vida de jovens brasileiros.",
+    texto: "Com o grande desenvolvimento técnico após pandemia, as formas de aposta foram se modificando cada vez mais, tendo atualmente as famosas "Bets" como principal plataforma de aposta entre jovens. No Brasil, esse indice cresce cada vez mais, resultando em jovens endividados e com dependências (vicios) nesses jogos. A mídia tem grande influência no crescimento desse indice. Sob esse prisma, influenciadores como Virgínia Fonseca, divulgam o "tigrinho" em suas redes sociais propagando que a aposta é um caminho seguro para gerar renda rápida e estável, sendo que o número de endividados pelos jogos decolaram. É notório que cada vez mais jovens ficam viciados nas apostas, na música "Powder" da artista americana Melanie Martinez, relata o vicio por substâncias e a complexidade de largar um vício. Quando se trata de uma comunidade jovem, o estrago é muito grande, por conta da inocência é até mesmo falta de imaturidade. Com essa dependência virá um ciclo sem fim, aumentando então os números de viciados. Com tudo, as prefeituras de cada cidade deve fazer campainhas conscientizados sobre as "bets" e como o uso pode afetar seu futuro. Também é importante a criação de leis que proibem a divulgação dessas casas, para assim não tem propagandas gerando o desejo de apostar."
   },
 
   {
-    titulo: "Desigualdade social",
-    categoria: "Sociedade",
-    descricao: "Os obstáculos à construção de uma sociedade justa.",
-    texto: "Adicione aqui o texto completo desta redação."
+    titulo: "Inclusão digital",
+    categoria: "TEMA 5",
+    descricao: "Inclusão digital no Brasil: caminhos e desafios na sociedade contemporânea.",
+    texto: "No filme americano escritores da liberdade mostra uma professora que se muda para dar aula em uma escola de um bairro pobre, aonde os alunos têm rivalidades entre si. Ao decorrer da história, essa professora quer dar aulas mais elaboradas, porém a escola e nem os alunos não têm o material necessário. Ao comparar com a sociedade atual brasileira, ainda tem lugares com escassez de tecnologia, gerando uma desigualdade no país. Também é importante destacar que as oportunidades de trabalho ou formação é afetado. Sobre esse prisma, o Brasil tem uma abundância de pessoas sem acesso á tecnologia de qualidade ou até mesmo sem acesso nenhum. Com tudo, isso afeta na formação escolar, já que muitas escolas exigem trabalhos complexos que tem que serem feitos com o uso de computadores. A ingressão ao mundo do trabalho está cada vez mais técnica, nessa era de inteligência artificial as profissões estão se desenvolvendo em torno de tecnologia e computação e quem não consegue se formar ou até mesmo não ter um curso básico de computação perde oportunidades de emprego. Diante disso, o governo federal deve fornecer tecnologias básicas aos moradores com pouco poder aquisitivo, como, por exemplo, um notebook para cada família que recebe algum auxílio (bolsa família ou até o pé-de-meia), como incentivo ao estudo. Com mais pessoas no mundo tecnológico haverá um crescimento na economia do país e diminuição de índices de pessoas sem letramento digital."
   },
 
   {
-    titulo: "Saúde e qualidade de vida",
-    categoria: "Saúde",
-    descricao: "Reflexões sobre bem-estar.",
-    texto: "Adicione aqui o texto completo desta redação."
+    titulo: "Estética",
+    categoria: "TEMA 6",
+    descricao: "Cultura fitness: bem-estar ou busca por estética inatingível.",
+    texto: "Na música weight watchers da cantora Melanie Martinez, crítica como a sociedade comenta sobre o seu corpo e como ele não se encaixa nos padrões da década. Diante disso esses padrões estão afetando a comunidade juvenil, fazendo com que os jovens busquem cada vez o "corpo ideal". Isso se deve principalmente por conta das redes sociais e do cinema comum(genérico). As redes sócias intensificam os jovens a terem o 'corpo perfeito' principalmente por conta dos influenciados que fazem vídeos sobre o conteúdo "fitness" e dizem ser necessário ter aquele corpo por ser saudável, mas a realidade é que é por pura estética e padronização. Com isso, o cinema tem grande influência nesse cenário, pois na maioria dos filmes, séries e novelas os atores são sempre magros e padronizados, principalmente os que interpretam jovens (16 á 18 anos). Diante disso, a prefeitura de cada cidade no Brasil deve fazer campanhas de conscientização sobre a aceitação do seu próprio corpo e explicar o real motivo pelo qual se deve fazer exercícios, para ter uma vida saudável. O cinema também deve ter mais atores com corpos diferentes para prover a diferença e a aceitação dos que o assistem."
   },
 
   {
     titulo: "O futuro das cidades",
-    categoria: "Urbanismo",
+    categoria: "TEMA ",
     descricao: "Espaços urbanos e cidadania.",
     texto: "Adicione aqui o texto completo desta redação."
   },
 
   {
-    titulo: "Consumo consciente",
-    categoria: "Meio ambiente",
-    descricao: "Hábitos de consumo e sustentabilidade.",
-    texto: "Adicione aqui o texto completo desta redação."
+    titulo: "Povos originários",
+    categoria: "TEMA 8",
+    descricao: "Povos originários e direitos constitucionais: desafios para a efetivação da cidadania indígena no Brasil.",
+    texto: "No filme Avatar, estreado em 2009 e dirigido por James Cameron, se passa em outro planeta chamado Pandora aonde seres humanos criam avatares de seus corpos se transformando assim em na'vis(nativos de Pandora). No filme, os humanos vão para Pandora atrás de minérios, eles exploram o território, desmatam as florestas e descredibilizam a religião desse povo. Em questão do Brasil, esse cenário não difere, os povos indígenas que aqui vivem, sofrem com a exploração de suas terras e descriminados por sua religião ou modo de vida. Isso de deve por conta da exploração territorial e discriminação religiosa. Sob esse prisma, a busca por recursos nas terras reservadas dos povos originários é crescente, conforme o G1 terras indígenas sofrem exploração de garimpo. Nesse ano está sendo regulamentado uma lei para a extração de minérios nessas terras, contradizendo o direito das comunidades indígenas no Brasil, já que é um direito desses povos eles poderem utilizar suas terras como preferirem, sem interação de pessoas de fora. Com tudo, a descriminação religiosa também é um fator protegido pelos direitos dos indígenas. Conforme a Constituição Federal os povos indígenas têm total escolha das suas crenças e modo de vida, porém, ainda é evidente o preconceito que eles sofrem. Diante disso, cabe ao ministério dos povos indígenas com a prefeitura municipal de cada cidade, estipular uma medida contra a exploração das terras, priorizando o bem-estar dessas pessoas Também é interessante incrementar o ensino de crenças indígenas nas escolas (ensino religioso), para que o conhecimento dessas crenças seja mais fácil e sem preconceitos, para assim termos uma sociedade menos preconceutuosa."
   },
 
   {
     titulo: "A força da leitura",
-    categoria: "Educação",
+    categoria: "TEMA 9",
     descricao: "Como a leitura amplia perspectivas.",
     texto: "Adicione aqui o texto completo desta redação."
   },
 
   {
     titulo: "Inclusão e diversidade",
-    categoria: "Sociedade",
+    categoria: "TEMA 10",
     descricao: "A importância do respeito às diferenças.",
     texto: "Adicione aqui o texto completo desta redação."
   },
 
   {
     titulo: "Desafios da comunicação",
-    categoria: "Tecnologia",
+    categoria: "TEMA 11",
     descricao: "O papel da informação.",
     texto: "Adicione aqui o texto completo desta redação."
   },
 
   {
     titulo: "Patrimônio histórico",
-    categoria: "Cultura",
+    categoria: "TEMA 12",
     descricao: "A preservação da memória coletiva.",
     texto: "Adicione aqui o texto completo desta redação."
   },
