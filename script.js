@@ -102,10 +102,10 @@ const redacoes = [
   },
 
   {
-    titulo: "O futuro das cidades",
-    categoria: "TEMA ",
-    descricao: "Espaços urbanos e cidadania.",
-    texto: "Adicione aqui o texto completo desta redação."
+    titulo: "Agro",
+    categoria: "AGRO FORTE, FUTURO SUSTENTÁVEL: EQUILÍBRIO ENTRE PRODUÇÃO E MEIO AMBIENTE",
+    descricao: "Agro forte, futuro sustentável: equilíbrio entre produção e meio ambiente, discutindo caminhos possíveis para garantir a produtividade no campo sem comprometer as gerações futuras.",
+    texto: "O filme animado 'Lorax, em busca da trufa perdida' se passa em uma sociedade distópica aonde as pessoas moram eu uma 'cidade de mentira', as árvores eram de plástico e o ar(vento) era vendido. No passado da história, um homem derrubou todas as árvores para criar um produto, pensando somente no lucro que ele tinha. Isso gerou o desmatamento da floresta inteira e ajudou a consolidar esse modelo de cidade, aonde não havia mais a natureza ou até mesmo ar fresco. Diante disso o Brasil tem o agronegócio negócio como principal fonte do PIB, isso traz como consequência o desmatamento de campos e a perda da biodiversidade local. Sob esse prisma, o agronegócio vem crescendo da vez mais, é valido pensar se vale a pena os danos causados para obter lucros, com as grandes queimadas e desmatamento de campos para pastagem, o território brasileiro fica severamente prejudicado, afetando a biodiversidade, principalmente na Amazônia e no Cerrado(são os principais lugares de pasto). Com isso, a perda de biodiversidade é irreversível, ambiente destruídos não vão ter mais suas formas de vida do mesmo jeito, como espécies de plantas e até mesmo animais. Diante disso, o governo federal deve criar uma lei direcionada ao agronegócio, principalmente impondo limites para o desmatamento, para evitar danos as gerações futuras." ,
   },
 
   {
@@ -116,10 +116,10 @@ const redacoes = [
   },
 
   {
-    titulo: "A força da leitura",
+    titulo: "Algoritmo",
     categoria: "TEMA 9",
-    descricao: "Como a leitura amplia perspectivas.",
-    texto: "Adicione aqui o texto completo desta redação."
+    descricao: "Consumo, mídia e cultura: como referências mediadas por algoritmos influenciam os modos de vida na sociedade contemporânea.",
+    texto: "O documentário O dilema das redes reproduzido pela Netflix, apresenta o funcionamento dos algoritmos e mostra como eles sãu direcionados especialmente para cada pessoa, conforme a interesse de cada usuario. Diante disso, percebe-se que as redes sociais influenciam diretamente na forma de opiniãn, hábitos e consumo. Entre os jovens esse fenómeno ocorre principalmente por conta da atuação da mídia e pela fragilidade da educação familiar sobre o uso consciente das redes. Sob esse prisma, vale destacar que a influência da midia é uma grande responsável por construir comportamentos socias nos usuários. Na música spader web da cantora americana Melanie Martinez demonstra como estamos sendo manipulados pelas redes sociais, na música é utilizado uma analogia de que a leia da aranha são as redes que està nos prendendo, sendo assim, fácil ser manipulado pelo algoritmo Logo os usuários podem passar a associar a felicidade e o pertencimento aquilo que consomem, tomando assim cada vez mais influenciados pelas referéricias digitais. Com isso, deve responsabilizar a familia por esse cenário, já que a ausência de orientação do uso dessas plataformas faz com que jovens e até mesmo crianças conectadas a esse mundo, sejam mais suscetiveis a putilicidades direcionadas, caindo assim, na teia da aranha (spider web, de Melanie Martinez). Dessa forma, a falta de diálogo sobre educação digital contribui para que o usuário não caia no logaritmo das redes. Diante disso o ministério da educação em parceria com a comunidade escolar deveni promover palestras para a conscientização do funcionamento dos algoritmos nas redes sociais e os seus maleficios. Também cabe a cada familia alertar sobre os cuidados que se deve ter ao utilizar as redes sociais. Ao tomar esses cuidados, buscamos formar uma sociedade com individuos criticos e consciente, que possam utilizar as redes sócias sem serem ou sentirem que estão manipulados."
   },
 
   {
