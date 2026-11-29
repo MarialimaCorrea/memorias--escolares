@@ -60,10 +60,10 @@ function fecharRedacao() {
 
 const redacoes = [
   {
-    titulo: "O valor da educação",
-    categoria: "Educação",
-    descricao: "Uma reflexão sobre o papel da educação.",
-    texto: "Adicione aqui o texto completo desta redação."
+    titulo: "TEMA 1",
+    categoria: "Desastres ambientais",
+    descricao: "Quando a seca encontra a enchente: impactos sociais e econômicos das mudanças no ciclo hidrológico",
+    texto: "Em maio de 2024, ocorreu um dos maiores episódios de enchentes no Rio Grande do sul, atingindo mais de 300 cidades gaúchas e desabrigou milhares de pessoas. O estado, que havia enfrentado longos períodos de seca anteriormente, tinha o cenário perfeito para o caos, como: solo seco e compactado, a água da chuva não era absorvida adequadamente. Esses problemas decorrem, sobre tudo, das mudanças climáticas e da interferência humana na natureza. Diante disso, as mudanças climáticas atuam como um dos principais fatores responsáveis pela intensificação das enchentes. Segundo o IPCC, o aumento da temperatura global altera o regime de chuvas, tornando os eventos climáticos mais extremos e frequentes. Dessa forma, o acúmulo excessivo de precipitações em curtos períodos sobrecarrega rios e sistemas de drenagem, agravando as enchentes e ampliando seus impactos sociais. Além disso, a ação humana também contribui significadamente para esse cenário. A urbanização desordenada, marcada pela impermeabilização do solo e pela ocupação irregular de áreas de risco, dificulta o escoamento da água e potencializa alagamentos. Nesse contexto, a negligência no planejamento urbano intensifica os efeitos das alterações no ciclo hidrológico, afetando principalmente as populações mais vulneráveis. Desse modo, cabe ao governo adotar medidas para mitigar tais problemas, como investir em infraestrutura urbana, sistemas eficientes de drenagem e políticas de controle da ocupação do solo, também é fundamental promover a conscientização da população acerca da preservação ambiental. Assim será possível reduzir os impactos das mudanças no ciclo hidrológico."
   },
 
   {
