@@ -350,97 +350,146 @@ section {
 }
 
 
-/* MEMÓRIAS */
+
+/* MEMÓRIAS - GALERIA DE POLAROIDES */
 
 .memoria-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 55px 35px;
 
-  margin-top: 40px;
+  margin-top: 55px;
+  padding: 15px 10px;
 }
 
 .memoria {
-  min-height: 250px;
-
-  padding: 25px;
-
-  border-radius: 8px;
-
-  transition: 0.3s;
+  min-width: 0;
+  text-align: center;
+  transition: transform 0.3s ease;
 }
 
-.memoria:hover {
-  transform: translateY(-6px);
-  box-shadow: 0 15px 35px #35304b12;
+/* MOLDURA BRANCA */
+
+.polaroid-foto {
+  padding: 12px 12px 20px;
+
+  background: #fff;
+  border-radius: 3px;
+
+  box-shadow: 0 8px 25px #35304b18;
+
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
 }
 
-.memoria:nth-child(1) {
-  background: #eee5f8;
-}
+/* FOTOGRAFIA */
 
-.memoria:nth-child(2) {
-  background: #e2edf9;
-}
-
-.memoria:nth-child(3) {
-  background: #e2f0e5;
-}
-
-.memoria:nth-child(4) {
-  background: #e8e5f7;
-}
-
-.memoria:nth-child(5) {
-  background: #e1f0ed;
-}
-
-.memoria .numero {
-  color: var(--roxo);
-  font: 11px var(--mono);
-}
-
-.memoria .icone {
-  margin: 20px 0;
-
-  color: var(--roxo);
-  font-size: 30px;
-}
-
-.memoria h3 {
-  margin: 10px 0;
-
-  font: 600 24px var(--serif);
-}
-
-.memoria p {
-  color: #6f6c7e;
-
-  font-size: 13px;
-  line-height: 1.7;
-}
-
-.memoria button {
+.polaroid-foto img {
   width: 100%;
+  aspect-ratio: 4 / 3;
 
-  margin-top: 15px;
-  padding: 14px 0 0;
+  object-fit: cover;
+  display: block;
 
-  border: 0;
-  border-top: 1px solid #bcb2cd;
+  background: #e9e5ef;
+}
 
-  background: none;
+/* LEGENDA */
+
+.legenda {
+  padding: 14px 5px 0;
+}
+
+.legenda h3 {
+  margin: 0 0 8px;
 
   color: var(--texto);
-  font: 11px var(--mono);
-
-  text-align: left;
-
-  transition: color 0.2s;
+  font: 600 21px var(--serif);
 }
 
-.memoria button:hover {
+.legenda p {
+  margin: 0;
+
+  color: var(--cinza);
+  font: 12px/1.7 var(--sans);
+}
+
+/* PEQUENO TEXTO ABAIXO DA POLAROID */
+
+.memoria-data {
+  display: block;
+
+  margin-top: 16px;
+
   color: var(--roxo);
+  font: 10px var(--mono);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+/* INCLINAÇÕES DAS FOTOGRAFIAS */
+
+.memoria:nth-child(1) .polaroid-foto {
+  transform: rotate(-3deg);
+}
+
+.memoria:nth-child(2) .polaroid-foto {
+  transform: rotate(2deg);
+}
+
+.memoria:nth-child(3) .polaroid-foto {
+  transform: rotate(-2deg);
+}
+
+.memoria:nth-child(4) .polaroid-foto {
+  transform: rotate(2.5deg);
+}
+
+.memoria:nth-child(5) .polaroid-foto {
+  transform: rotate(-2deg);
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+
+.memoria:hover .polaroid-foto {
+  transform: rotate(0deg) translateY(-7px);
+  box-shadow: 0 18px 35px #35304b25;
+}
+
+/* TABLETS */
+
+@media (max-width: 850px) {
+  .memoria-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 45px 25px;
+  }
+}
+
+/* CELULARES */
+
+@media (max-width: 600px) {
+  .memoria-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+
+    max-width: 380px;
+    margin: 40px auto 0;
+  }
+
+  .polaroid-foto {
+    padding: 12px 12px 20px;
+  }
+
+  .polaroid-foto img {
+    aspect-ratio: 4 / 3;
+  }
+
+  .legenda h3 {
+    font-size: 22px;
+  }
+
+  .legenda p {
+    font-size: 13px;
+  }
 }
 
 
